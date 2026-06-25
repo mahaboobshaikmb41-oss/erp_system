@@ -1,0 +1,8 @@
+.table-actions a, .table-actions form {
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.card-stat {
+    border-left: 4px solid #0d6efd;
+}

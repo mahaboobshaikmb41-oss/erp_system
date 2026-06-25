@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1>Welcome, {{ user.get_full_name|default:user.username }}</h1>
+<p class="text-muted">
+    KPI cards (open orders, low stock, outstanding receivables/payables) are added in Phase 9
+    once the Sales, Inventory, and Invoicing modules exist.
+</p>
+{% endblock %}
